@@ -5335,6 +5335,17 @@
     "Physical": "X"
   },
   {
+    "Company": "Pedersen Fargehandel AS",
+    "Address": "Borggata 8",
+    "Postal Code": "NO-1721",
+    "City": "Sarpsborg",
+    "Country": "NO",
+    "Website": "",
+    "Phone": "+47 69148360",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
     "Company": "Jacobsen Møbler Aabenraa ApS",
     "Address": "Løgumklostervej 145",
     "Postal Code": "6200",
@@ -5940,6 +5951,17 @@
     "Physical": "X"
   },
   {
+    "Company": "S.C. September Media S.R.L. / Oddity ",
+    "Address": "Aleea Mihail Sadoveanu",
+    "Postal Code": "707405",
+    "City": "Lasi",
+    "Country": "RO",
+    "Website": "",
+    "Phone": "",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
     "Company": "Livingshop",
     "Address": "Toldbodvej 4",
     "Postal Code": "6857",
@@ -6024,6 +6046,17 @@
     "Country": "IT",
     "Website": "",
     "Phone": "39075844362",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
+    "Company": "POETIC DESIGN TRADE S.R.L.",
+    "Address": "MUN. CLUJ-NAPOCA",
+    "Postal Code": "CLUJ-NAPOC",
+    "City": "Cluj-Napoca, 400572",
+    "Country": "RO",
+    "Website": "",
+    "Phone": "+40 758656656",
     "Online": "",
     "Physical": "X"
   },
