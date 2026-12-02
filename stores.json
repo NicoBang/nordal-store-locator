@@ -5005,6 +5005,17 @@
     "Physical": "X"
   },
   {
+    "Company": "Serenissime V/Christelle Rouméjon ",
+    "Address": "50 rue de l’ancien couvent",
+    "Postal Code": "69440",
+    "City": "Chabanière ",
+    "Country": "FR",
+    "Website": "",
+    "Phone": "",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
     "Company": "Marget sp. z o.o.",
     "Address": "Tadeusza Micinskiego 8",
     "Postal Code": "30-426",
@@ -5276,6 +5287,17 @@
     "Country": "FR",
     "Website": "https://www.labo-concept-store.fr",
     "Phone": "",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
+    "Company": "Maison & Privilège ",
+    "Address": "9 rue Rifle Rafle",
+    "Postal Code": "13100",
+    "City": "Aix-en-Provence",
+    "Country": "FR",
+    "Website": "",
+    "Phone": "+33 6 17 46 08 10",
     "Online": "",
     "Physical": "X"
   },
