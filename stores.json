@@ -264,17 +264,6 @@
     "Physical": "X"
   },
   {
-    "Company": "Obi Home",
-    "Address": "Payglop 25",
-    "Postal Code": "1811HM",
-    "City": "Alkmaar",
-    "Country": "NL",
-    "Website": "",
-    "Phone": "+31630073231",
-    "Online": "",
-    "Physical": "X"
-  },
-  {
     "Company": "Boutique Atelier Salon de thé",
     "Address": "14, rue du Maquis",
     "Postal Code": "84110",
@@ -297,14 +286,14 @@
     "Physical": "X"
   },
   {
-    "Company": "Celebra La Vida",
-    "Address": "Raadhuisstraat 45",
-    "Postal Code": "4701PM",
-    "City": "Roosendaal",
+    "Company": "Schins Home",
+    "Address": "Smedestraat 3-6-15",
+    "Postal Code": "6211GK",
+    "City": "Maastricht",
     "Country": "NL",
-    "Website": "https://www.celebralavida.store",
-    "Phone": "+31(0)646700998",
-    "Online": "X",
+    "Website": "",
+    "Phone": "+31(0)648451500",
+    "Online": "",
     "Physical": "X"
   },
   {
@@ -319,28 +308,6 @@
     "Physical": "X"
   },
   {
-    "Company": "Via Andrea",
-    "Address": "Rozengracht 37",
-    "Postal Code": "8861EX",
-    "City": "Harlingen",
-    "Country": "NL",
-    "Website": "",
-    "Phone": "+31(0)651188991",
-    "Online": "",
-    "Physical": "X"
-  },
-  {
-    "Company": "Borg´s Unlimited",
-    "Address": "Hobbemastraat 8, 3 voor",
-    "Postal Code": "1071ZA",
-    "City": "Amsterdam",
-    "Country": "NL",
-    "Website": "",
-    "Phone": "+31(0)651740092",
-    "Online": "",
-    "Physical": "X"
-  },
-  {
     "Company": "SNUF EN SHOE B.V.",
     "Address": "Europaplein 12",
     "Postal Code": "5374 BM",
@@ -349,17 +316,6 @@
     "Website": "",
     "Phone": "+31(0)653642698",
     "Online": "",
-    "Physical": "X"
-  },
-  {
-    "Company": "Deens.nl",
-    "Address": "Oranjestraat 1",
-    "Postal Code": "5091 BK",
-    "City": "Oost-, West- en Middelbeers",
-    "Country": "NL",
-    "Website": "https://www.deens.nl",
-    "Phone": "+31 (0)622621117",
-    "Online": "X",
     "Physical": "X"
   },
   {
@@ -469,17 +425,6 @@
     "Country": "GB",
     "Website": "https://www.designvintage.co.uk",
     "Phone": "+44 1243573852",
-    "Online": "X",
-    "Physical": "X"
-  },
-  {
-    "Company": "Lofthus Interiør",
-    "Address": "Zeilmakersplein 2",
-    "Postal Code": "3751 BX",
-    "City": "Bunschoten-Spakenburg",
-    "Country": "NL",
-    "Website": "https://www.lofthus.nl",
-    "Phone": "310613341734",
     "Online": "X",
     "Physical": "X"
   },
@@ -1954,17 +1899,6 @@
     "Country": "NL",
     "Website": "https://www.thaagje.nl",
     "Phone": "310355241870",
-    "Online": "",
-    "Physical": "X"
-  },
-  {
-    "Company": "STUDIO UIJTERWAAL",
-    "Address": "Marktstraat 5",
-    "Postal Code": "1411CX",
-    "City": "Naarden",
-    "Country": "NL",
-    "Website": "",
-    "Phone": "310356225891",
     "Online": "",
     "Physical": "X"
   },
@@ -3946,17 +3880,6 @@
     "Website": "",
     "Phone": "",
     "Online": "",
-    "Physical": "X"
-  },
-  {
-    "Company": "Maurits",
-    "Address": "Mauritsstraat 17",
-    "Postal Code": "4811 EN",
-    "City": "Breda",
-    "Country": "NL",
-    "Website": "https://www.maurits-shop.nl",
-    "Phone": "+31(0)765426150",
-    "Online": "X",
     "Physical": "X"
   },
   {
