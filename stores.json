@@ -3960,6 +3960,17 @@
     "Physical": "X"
   },
   {
+    "Company": "THIS IS FROM",
+    "Address": "11 Agadati Baruch Street",
+    "Postal Code": "6993000",
+    "City": "Tel Aviv ",
+    "Country": "IL",
+    "Website": "https://www.thisisfrom.co",
+    "Phone": "+972 544868833",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
     "Company": "deko-schwester.de GmbH",
     "Address": "Lehmstiege 3",
     "Postal Code": "48477",
@@ -4682,6 +4693,17 @@
     "Country": "DE",
     "Website": "",
     "Phone": "4963187581",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
+    "Company": "Salt & Fig",
+    "Address": "Carrer Joan Riera Ferrari 2",
+    "Postal Code": "07660",
+    "City": "Cala D'or Mallorca",
+    "Country": "ES",
+    "Website": "",
+    "Phone": "+34 632 121 528",
     "Online": "",
     "Physical": "X"
   },
