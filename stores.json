@@ -2519,17 +2519,6 @@
     "Physical": "X"
   },
   {
-    "Company": "Fint Hjemme AS",
-    "Address": "Glitneveien 4",
-    "Postal Code": "NO-3151",
-    "City": "TOLVSRØD",
-    "Country": "NO",
-    "Website": "https://www.fint-hjemme.no/",
-    "Phone": "",
-    "Online": "X",
-    "Physical": "X"
-  },
-  {
     "Company": "DESIGNPLAN.NO AS",
     "Address": "Ole Martinussens vei 2",
     "Postal Code": "NO-8516",
@@ -6948,6 +6937,17 @@
     "Country": "NO",
     "Website": "",
     "Phone": "91791912",
+    "Online": "",
+    "Physical": "X"
+  },
+  {
+    "Company": "Fint Hjemme AS",
+    "Address": "Glitneveien 4",
+    "Postal Code": "NO-3151",
+    "City": "Tolvsrød",
+    "Country": "NO",
+    "Website": "",
+    "Phone": "",
     "Online": "",
     "Physical": "X"
   },
