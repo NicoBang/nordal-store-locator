@@ -4686,6 +4686,17 @@
     "Physical": "X"
   },
   {
+    "Company": "Kelly Design",
+    "Address": "3 rue de la Libération",
+    "Postal Code": "28210",
+    "City": "Nogent-le-Roi",
+    "Country": "FR",
+    "Website": "",
+    "Phone": "",
+    "Online": "X",
+    "Physical": ""
+  },
+  {
     "Company": "Depot - Heesch",
     "Address": "t Dorp 61 A",
     "Postal Code": "5384 MB",
@@ -7162,8 +7173,8 @@
   },
   {
     "Company": "Sj Design AS",
-    "Address": "Frydenlundgata 6A",
-    "Postal Code": "NO-0169",
+    "Address": "Pilestredet Park 29",
+    "Postal Code": "NO-0176",
     "City": "Oslo",
     "Country": "NO",
     "Website": "https://www.sjdesign.no",
