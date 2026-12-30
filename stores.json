@@ -4125,6 +4125,17 @@
     "Physical": "X"
   },
   {
+    "Company": "Unique Beds, Home & Living ",
+    "Address": "Løgstørvej 20 ",
+    "Postal Code": "9600",
+    "City": "Aars ",
+    "Country": "DK",
+    "Website": "https://www.uniquebeds.com",
+    "Phone": "60266864 ",
+    "Online": "X",
+    "Physical": ""
+  },
+  {
     "Company": "UAB \"Planet Group\"",
     "Address": "Minijos g 42",
     "Postal Code": "91197",
@@ -8083,5 +8094,16 @@
     "Phone": "35699969299",
     "Online": "",
     "Physical": "X"
+  },
+  {
+    "Company": "M FERRAIOLI RICCARDO",
+    "Address": "10 AV DU CDT NOAILLES ",
+    "Postal Code": "59380",
+    "City": "Spycker",
+    "Country": "FR",
+    "Website": "https://vodali-mobilier.fr",
+    "Phone": "",
+    "Online": "X",
+    "Physical": ""
   }
 ]
